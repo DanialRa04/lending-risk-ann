@@ -39,7 +39,3 @@ On the untouched 1,916-row test set:
 | ANN | 0.680 | 0.297 | 0.333 |
 
 The linear baseline slightly outperformed the ANN. That is useful evidence that a more complex model is not automatically better on a small tabular dataset. The notebook also saves the ANN learning curves, per-class report, and confusion matrix.
-
-## Limitations
-
-The dataset is a small historical sample and has no time field, so the random split does not test future-period drift. The model is not calibrated for financial decisions, does not audit fairness across protected groups, and must not be used to approve or reject loans.
